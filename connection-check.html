@@ -4,7 +4,7 @@
 <body><main><h1>Диагностика подключения VideoGrace</h1><p>Проверяем HTTPS, WSS и восстановление сохранённой сессии. Ничего не удаляется. Отчёт остаётся на устройстве; пароли, cookies и токены в него не включаются.</p><p id="status">Запускаем проверки…</p><button id="copy">Скопировать отчёт</button><a href="/?vg_hotfix=20261122-2">Вернуться в приложение</a><textarea id="report" readonly aria-label="Отчёт диагностики"></textarea><p>Подожди 15–20 секунд, затем скопируй отчёт и пришли его в наш чат.</p></main>
 <script>
 'use strict';
-const hosts=['demo.videograce.ru','demo1.videograce.ru','demo2.videograce.ru'];
+const hosts=[location.host];
 const started=Date.now();
 const report={version:1,started_at:new Date().toISOString(),user_agent:navigator.userAgent,https:[],wss:[],app_requests:[],app:null,locks:null};
 const output=document.getElementById('report'),status=document.getElementById('status');
